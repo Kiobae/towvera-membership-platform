@@ -176,3 +176,19 @@ render();
 
 
 const viewToggle=$('#view-toggle');if(viewToggle)viewToggle.onclick=()=>customerMode?closeCustomer():openCustomer();if(location.pathname.endsWith('customer-preview.html'))openCustomer();
+
+
+// Accessible mobile navigation drawer.
+(()=>{
+ const toggle=document.getElementById('mobile-menu-toggle');
+ const backdrop=document.getElementById('mobile-nav-backdrop');
+ const nav=document.getElementById('nav');
+ if(!toggle||!backdrop)return;
+ const close=()=>{document.body.classList.remove('mobile-nav-open');backdrop.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open navigation')};
+ const open=()=>{document.body.classList.add('mobile-nav-open');backdrop.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','Close navigation')};
+ toggle.addEventListener('click',()=>document.body.classList.contains('mobile-nav-open')?close():open());
+ backdrop.addEventListener('click',close);
+ nav?.addEventListener('click',event=>{if(event.target.closest('button[data-page]'))close()});
+ document.addEventListener('keydown',event=>{if(event.key==='Escape')close()});
+ window.addEventListener('resize',()=>{if(window.innerWidth>760)close()});
+})();
