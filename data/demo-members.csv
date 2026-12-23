@@ -1,0 +1,10 @@
+member_id,name,plan,status,annual_package,approved_usage,claims_used,loyalty_discount_pct
+TV-1048,Avery Morgan,Premium,Active,600,420,2,10
+TV-1047,Noah Bennett,Standard,Active,400,95,1,0
+TV-1046,Olivia Carter,Basic,Active,200,0,0,0
+TV-1045,Ethan Brooks,Premium,Active,600,570,3,20
+TV-1044,Mia Foster,Standard,Active,400,130,1,10
+TV-1043,Liam Parker,Basic,Inactive,200,35,1,0
+TV-1042,Sophia Reed,Premium,Active,600,180,1,30
+TV-1041,Lucas Hayes,Standard,Active,400,285,2,0
+TV-1040,Melissa Figueroa-salas,Premium,Active,600,75,0,0
